@@ -42,3 +42,18 @@ Smart Clinic Management System with complete specification and C4 architecture d
 
 ### Reflection
 [REFLECTION.md](REFLECTION.md)
+
+
+## Assignment 5 Documentation
+
+### Use Case Diagram
+[USE_CASE_DIAGRAM.md](USE_CASE_DIAGRAM.md)
+
+### Use Case Specifications
+[USE_CASE_SPECIFICATIONS.md](USE_CASE_SPECIFICATIONS.md)
+
+### Test Cases
+[TEST_CASES.md](TEST_CASES.md)
+
+### Reflection
+[ASSIGNMENT5_REFLECTION.md](ASSIGNMENT5_REFLECTION.md)
