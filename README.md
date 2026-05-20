@@ -57,3 +57,18 @@ Smart Clinic Management System with complete specification and C4 architecture d
 
 ### Reflection
 [ASSIGNMENT5_REFLECTION.md](ASSIGNMENT5_REFLECTION.md)
+
+
+## Assignment 6 Documentation
+
+### User Stories
+[USER_STORIES.md](USER_STORIES.md)
+
+### Product Backlog
+[PRODUCT_BACKLOG.md](PRODUCT_BACKLOG.md)
+
+### Sprint Plan
+[SPRINT_PLAN.md](SPRINT_PLAN.md)
+
+### Reflection
+[ASSIGNMENT6_REFLECTION.md](ASSIGNMENT6_REFLECTION.md)
