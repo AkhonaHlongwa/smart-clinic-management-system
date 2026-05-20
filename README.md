@@ -31,3 +31,14 @@ The system aims to digitize clinic operations and improve healthcare service del
 ## Author
 Akhona Hlongwa# smart-clinic-management-system
 Smart Clinic Management System with complete specification and C4 architecture diagrams
+
+## Additional Documentation
+
+### Stakeholder Analysis
+[STAKEHOLDER_ANALYSIS.md](STAKEHOLDER_ANALYSIS.md)
+
+### System Requirements Document
+[SYSTEM_REQUIREMENTS_DOCUMENT.md](SYSTEM_REQUIREMENTS_DOCUMENT.md)
+
+### Reflection
+[REFLECTION.md](REFLECTION.md)
