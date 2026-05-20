@@ -94,3 +94,8 @@ Smart Clinic Management System with complete specification and C4 architecture d
 ## GitHub Project Board
 
 ![Project Board](project-board.png)
+
+
+## Work In Progress (WIP)
+
+![WIP Board](wip-board.png)
