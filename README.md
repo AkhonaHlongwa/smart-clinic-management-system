@@ -1,2 +1,33 @@
-# smart-clinic-management-system
+# Smart Clinic Management System
+
+## Introduction
+The Smart Clinic Management System is a software platform designed to help clinics manage patients, appointments, doctors, medical records, billing, and notifications efficiently.
+
+The system aims to digitize clinic operations and improve healthcare service delivery through automation and centralized data management.
+
+## Project Objectives
+- Manage patient records
+- Schedule appointments
+- Manage doctors and staff
+- Store medical history securely
+- Generate reports and analytics
+- Send appointment notifications
+
+## Documentation
+
+### Specification Document
+[SPECIFICATION.md](SPECIFICATION.md)
+
+### Architecture Document
+[ARCHITECTURE.md](ARCHITECTURE.md)
+
+## Proposed Technologies
+- Frontend: React
+- Backend: Node.js + Express
+- Database: PostgreSQL
+- Authentication: JWT
+- Deployment: Docker
+
+## Author
+Akhona Hlongwa# smart-clinic-management-system
 Smart Clinic Management System with complete specification and C4 architecture diagrams
