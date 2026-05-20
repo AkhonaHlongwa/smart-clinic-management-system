@@ -77,3 +77,15 @@ Smart Clinic Management System with complete specification and C4 architecture d
 ## GitHub Milestone
 
 ![Milestone](milestone.png)
+
+
+## Assignment 7 Documentation
+
+### Template Analysis
+[template_analysis.md](template_analysis.md)
+
+### Kanban Explanation
+[kanban_explanation.md](kanban_explanation.md)
+
+### Reflection
+[reflection.md](reflection.md)
