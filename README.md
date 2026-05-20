@@ -72,3 +72,8 @@ Smart Clinic Management System with complete specification and C4 architecture d
 
 ### Reflection
 [ASSIGNMENT6_REFLECTION.md](ASSIGNMENT6_REFLECTION.md)
+
+
+## GitHub Milestone
+
+![Milestone](milestone.png)
